@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "lib": ["ES2021", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "moduleDetection": "force",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@infinity/shared": ["packages/shared/src/index.ts"],
+      "@infinity/shared/*": ["packages/shared/src/*"],
+      "@infinity/core": ["packages/core/src/index.ts"],
+      "@infinity/core/*": ["packages/core/src/*"],
+      "@infinity/embedding": ["packages/embedding/src/index.ts"],
+      "@infinity/embedding/*": ["packages/embedding/src/*"],
+      "@infinity/datasets": ["packages/datasets/src/index.ts"],
+      "@infinity/datasets/*": ["packages/datasets/src/*"],
+      "@infinity/server": ["packages/server/src/index.ts"],
+      "@infinity/server/*": ["packages/server/src/*"]
+    }
+  }
+}

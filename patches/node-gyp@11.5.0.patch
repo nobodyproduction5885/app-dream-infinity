@@ -1,0 +1,36 @@
+diff --git a/lib/find-visualstudio.js b/lib/find-visualstudio.js
+index 65f4a61..914bdf4 100644
+--- a/lib/find-visualstudio.js
++++ b/lib/find-visualstudio.js
+@@ -122 +122 @@ class VisualStudioFinder {
+-    return this.findVSFromSpecifiedLocation([2019, 2022])
++    return this.findVSFromSpecifiedLocation([2019, 2022, 2026])
+@@ -165 +165 @@ class VisualStudioFinder {
+-    return this.findNewVSUsingSetupModule([2019, 2022])
++    return this.findNewVSUsingSetupModule([2019, 2022, 2026])
+@@ -226 +226 @@ class VisualStudioFinder {
+-    return this.findNewVS([2019, 2022])
++    return this.findNewVS([2019, 2022, 2026])
+@@ -250 +250 @@ class VisualStudioFinder {
+-      '&{Add-Type -Path \'' + csFile + '\';' + '[VisualStudioConfiguration.Main]::PrintJson()}'
++      '&{Add-Type -IgnoreWarnings -Path \'' + csFile + '\';' + '[VisualStudioConfiguration.Main]::PrintJson()}'
+@@ -389,6 +389,10 @@ class VisualStudioFinder {
+       ret.versionYear = 2022
+       return ret
+     }
++    if (ret.versionMajor === 18) {
++      ret.versionYear = 2026
++      return ret
++    }
+     this.log.silly('- unsupported version:', ret.versionMajor)
+     return {}
+   }
+@@ -456,6 +460,8 @@ class VisualStudioFinder {
+       return 'v142'
+     } else if (versionYear === 2022) {
+       return 'v143'
++    } else if (versionYear === 2026) {
++      return 'v145'
+     }
+     this.log.silly('- invalid versionYear:', versionYear)
+     return null

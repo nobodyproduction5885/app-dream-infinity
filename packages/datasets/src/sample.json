@@ -1,0 +1,32 @@
+[
+  {
+    "id": "d1",
+    "userId": "local-demo",
+    "t": "2025-01-10T03:00:00.000Z",
+    "title": "Flight over the ocean",
+    "text": "I flew above the ocean at night, stars glittering. A portal opened in the clouds.",
+    "vector": {},
+    "tags": ["flight", "ocean", "portal"],
+    "privacy": "private"
+  },
+  {
+    "id": "d2",
+    "userId": "local-demo",
+    "t": "2025-02-18T05:30:00.000Z",
+    "title": "House of mirrors",
+    "text": "In a house with many rooms and mirrors, a shadow chased me until I opened a door to light.",
+    "vector": {},
+    "tags": ["house", "mirror", "shadow", "chase", "light"],
+    "privacy": "private"
+  },
+  {
+    "id": "d3",
+    "userId": "local-demo",
+    "t": "2025-03-02T07:45:00.000Z",
+    "title": "Forest and fire",
+    "text": "Walking through a forest at dusk, I saw a small fire that turned into an animal of flame.",
+    "vector": {},
+    "tags": ["forest", "fire", "animal"],
+    "privacy": "private"
+  }
+]
