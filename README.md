@@ -1,22 +1,34 @@
 # Dream Infinity
 
-Keep a personal dream journal and explore connections between entries.
+**Side project** · Source under review
 
-## Source overview
+Explore connections between entries in a personal dream journal using a local client and server.
 
-The workspace includes `packages/`, `tests/`.
+[Current scope](docs/STATUS.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-This source snapshot is under review. Some assets, datasets and local configuration may be absent. The checks below cover selected components. Full runtime behavior remains unverified.
+## Try a small example
 
-## Local data
+Start with [`packages/server/src/config.ts`](packages/server/src/config.ts).
 
-Keep personal workspaces, browser profiles, credentials, backups and exports outside this checkout. Use fictional test inputs. Review changes in a separate copy before sharing. Ignore rules cannot protect tracked files.
+Use two fictional entries. Inspect stored fields and test backup and deletion in a separate workspace. Keep the UI and API bound to loopback.
 
+## Scope and data
 
-## Source checks
+Use fictional entries for evaluation. The server defaults to loopback. Confirm where journal data persists before entering anything personal.
 
-- Selected checks completed on Windows with Node 24. See the package scripts for available commands.
+Use fictional inputs in a separate workspace. Keep credentials, personal data, exports and backups outside the checkout.
+
+## Check the source
+
+Use Node 24.18 or a compatible later 24.x release and `pnpm@9.0.0`. See [package scripts](package.json) for the available checks. Start in a clean checkout at the repository root.
+
+```sh
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm -r run build
+```
+
+These checks cover selected components. See [validation boundaries](docs/STATUS.md) before using the results to assess a release.
 
 ## License
 
-Source-available evaluation. See the root license file for the applicable terms. Third-party material retains its own terms.
+[Source-available evaluation](LICENSE) applies to the original project material. Third-party components retain their own terms.

@@ -59,9 +59,9 @@ export function createServer({
     request.log.error(
       {
         method: request.method,
-        url: request.url,
+        route: request.routeOptions.url ?? 'unmatched',
         statusCode: reply.statusCode,
-        errorName: error.name,
+        errorName: error instanceof Error ? error.name : 'UnknownError',
       },
       'Unhandled request error',
     );
@@ -74,7 +74,7 @@ export function createServer({
     const payload: ErrorResponse =
       status >= 500
         ? { error: 'internal server error' }
-        : { error: error.message || 'request failed' };
+        : { error: 'request failed' };
 
     reply.status(status).send(ErrorSchema.parse(payload));
   });
