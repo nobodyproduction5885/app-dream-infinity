@@ -14,10 +14,13 @@
     "@infinity/core": "workspace:*",
     "@infinity/embedding": "workspace:*",
     "@infinity/datasets": "workspace:*",
-    "fastify": "^5.0.0",
+    "fastify": "5.12.10",
     "tsx": "^4.15.7",
-    "uuid": "^9.0.1",
-    "zod": "^3.23.8"
+    "uuid": "11.1.1",
+    "zod": "^4.6.7"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
 }

@@ -6,16 +6,17 @@
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3400",
     "build": "next build",
-    "start": "next start -p 3400",
+    "start": "next start -H 127.0.0.1 -p 3400",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "next": "14.2.5",
+    "next": "15.5.29",
     "react": "18.2.0",
     "react-dom": "18.2.0"
   },
   "devDependencies": {
     "@types/react": "18.2.79",
-    "@types/react-dom": "18.2.25"
+    "@types/react-dom": "18.2.25",
+    "typescript": "5.9.3"
   }
 }

@@ -1,9 +1,8 @@
 import type { FastifyReply } from 'fastify';
 import {
   ZodError,
-  type SafeParseReturnType,
+  type ZodSafeParseResult,
   type ZodTypeAny,
-  type input as ZodInput,
   type output as ZodOutput,
 } from 'zod';
 import { ErrorSchema } from '@infinity/shared';
@@ -47,7 +46,6 @@ export function formatValidationError(error: ZodError): string {
     .join('; ');
 }
 
-type SchemaInput<TSchema extends ZodTypeAny> = ZodInput<TSchema>;
 type SchemaOutput<TSchema extends ZodTypeAny> = ZodOutput<TSchema>;
 
 /**
@@ -56,7 +54,7 @@ type SchemaOutput<TSchema extends ZodTypeAny> = ZodOutput<TSchema>;
 function toSafeParseResult<TSchema extends ZodTypeAny>(
   schema: TSchema,
   payload: unknown,
-): SafeParseReturnType<SchemaInput<TSchema>, SchemaOutput<TSchema>> {
+): ZodSafeParseResult<SchemaOutput<TSchema>> {
   return schema.safeParse(payload);
 }
 

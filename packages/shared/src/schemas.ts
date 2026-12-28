@@ -28,7 +28,7 @@ export const Archetype = z.enum([
 /** Historical stored values; local journal mutations normalize records to `private`. */
 export const DreamPrivacySchema = z.enum(['private', 'shared', 'public']);
 
-export const ArchetypeVectorSchema = z.record(Archetype, z.number());
+export const ArchetypeVectorSchema = z.partialRecord(Archetype, z.number());
 
 export const ErrorSchema = z.object({
   error: z.string().min(1),
